@@ -26,6 +26,7 @@ It is also possible to scan the item's UPC (or other identifying barcode) to aut
 ### Products
 
 The products page is for adding or editing product information. 
+
 [add_prod.webm](https://github.com/user-attachments/assets/33af6b74-8c40-461e-a8d7-15508fbac44c)
 
 Each product <b>requires</b> the following information when being added:
@@ -46,10 +47,12 @@ The following information is recommended, but not required:
     <tr><td class="reference">Sale Price</td><td>The price the item sells at</td></tr>
 </table>
 These values can be set at any time using the item's Edit menu in the Products page.
+
 [edit_prod_sm.webm](https://github.com/user-attachments/assets/213b0c85-7f3c-45ea-8b21-04f4e9be6fa9)
 
 
 It is possible to sort items based on location, category, or the item's UPC. 
+
 [prod_quick_sort_sm.webm](https://github.com/user-attachments/assets/0a372d17-0c29-4871-9067-9a3b7afb46d0)
 
 Similarly to the Summary page, items that are running low will also turn yellow, orange, or red, depending on stock levels.
