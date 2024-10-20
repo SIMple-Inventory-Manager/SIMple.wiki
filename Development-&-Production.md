@@ -7,6 +7,9 @@ Deployment using a WSGI such as gunicorn can be used like this:
 ```bash
 $ DATABASE_NAME=$USER/inventory.sqlite gunicorn -w 4 inventory.app:app
 ```
+After the WSGI application is started, you'll need to use Apache2 or NGINX to proxy pass to your desired domain or subdomain.
+
+NOTE: There is currently a bug when using NGINX proxy pass to a gunicorn instance. To date I've only successfully gotten Apache2 to successfully proxy pass, so Apache2 is recommended. 
 
 #### Database schema
 Currently, the database is initialized with the following tables:
